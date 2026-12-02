@@ -20,7 +20,7 @@ permissions: {}
 
 jobs:
   publish-prowlarr:
-    uses: JorisJonkers-dev/github-workflows/.github/workflows/container-publish.yml@03112a3764e49ff73ceaf13ae542ed1dbb6bc14d # v0.51.1
+    uses: JorisJonkers-dev/github-workflows/.github/workflows/container-publish.yml@44af6285162c11ae9e9ed0cba70ad1507886b347 # v0.51.2
     with:
       require-package-proxy: true
       image-name: prowlarr
@@ -68,7 +68,7 @@ jobs:
       # The shared step also reads back the software version each image ships.
       - name: lock-images
         id: lock
-        uses: JorisJonkers-dev/github-workflows/actions/resolve-image-lock@03112a3764e49ff73ceaf13ae542ed1dbb6bc14d # v0.51.1
+        uses: JorisJonkers-dev/github-workflows/actions/resolve-image-lock@44af6285162c11ae9e9ed0cba70ad1507886b347 # v0.51.2
         with:
           name: prowlarr
           images: |
@@ -82,7 +82,7 @@ jobs:
       contents: read
       packages: write
       id-token: write
-    uses: JorisJonkers-dev/github-workflows/.github/workflows/publish-fragment.yml@03112a3764e49ff73ceaf13ae542ed1dbb6bc14d # v0.51.1
+    uses: JorisJonkers-dev/github-workflows/.github/workflows/publish-fragment.yml@44af6285162c11ae9e9ed0cba70ad1507886b347 # v0.51.2
     with:
       require-package-proxy: true
       project-file: deploy/prowlarr.project.yml
