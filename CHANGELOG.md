@@ -1,5 +1,17 @@
 # Changelog
 
+## [2.8.0](https://github.com/JorisJonkers-dev/prowlarr/compare/v2.7.1...v2.8.0) (2026-12-30)
+
+
+### Features
+
+* **deps:** update linuxserver/prowlarr docker tag to v2.7.0.5723-ls168 ([#27](https://github.com/JorisJonkers-dev/prowlarr/issues/27)) ([3defd54](https://github.com/JorisJonkers-dev/prowlarr/commit/3defd5416016f0967557efe1f3f6d8e1b8a0f09e))
+
+
+### Bug Fixes
+
+* **ci:** cancel superseded runs and skip label events ([#24](https://github.com/JorisJonkers-dev/prowlarr/issues/24)) ([5ced9b9](https://github.com/JorisJonkers-dev/prowlarr/commit/5ced9b95f54889b9ffff5cf40e9ed54e47cdb492))
+
 ## [2.7.1](https://github.com/JorisJonkers-dev/prowlarr/compare/v2.7.0...v2.7.1) (2026-11-12)
 
 
